@@ -1,0 +1,78 @@
+=== Ground Station Telemetry Monitor ===
+Stream: data/sample_telemetry.csv
+
+[   182.0 s] ANOMALY OUT_OF_RANGE  batt_voltage  value=    22.547 V (limit 24.0..32.0)
+[   183.0 s] ANOMALY OUT_OF_RANGE  batt_voltage  value=    20.722 V (limit 24.0..32.0)
+[   184.0 s] ANOMALY OUT_OF_RANGE  batt_voltage  value=    20.778 V (limit 24.0..32.0)
+[   185.0 s] ANOMALY OUT_OF_RANGE  batt_voltage  value=    20.767 V (limit 24.0..32.0)
+[   186.0 s] ANOMALY OUT_OF_RANGE  batt_voltage  value=    20.749 V (limit 24.0..32.0)
+[   187.0 s] ANOMALY OUT_OF_RANGE  batt_voltage  value=    22.594 V (limit 24.0..32.0)
+[   321.0 s] ANOMALY RATE_SPIKE    coolant_temp  rate=     2.950 degC/s (limit 1.5)
+[   322.0 s] ANOMALY RATE_SPIKE    coolant_temp  rate=     3.170 degC/s (limit 1.5)
+[   323.0 s] ANOMALY RATE_SPIKE    coolant_temp  rate=     2.380 degC/s (limit 1.5)
+[   324.0 s] ANOMALY RATE_SPIKE    coolant_temp  rate=     4.000 degC/s (limit 1.5)
+[   325.0 s] ANOMALY RATE_SPIKE    coolant_temp  rate=     3.070 degC/s (limit 1.5)
+[   326.0 s] ANOMALY RATE_SPIKE    coolant_temp  rate=     2.700 degC/s (limit 1.5)
+[   327.0 s] ANOMALY RATE_SPIKE    coolant_temp  rate=     3.280 degC/s (limit 1.5)
+[   328.0 s] ANOMALY RATE_SPIKE    coolant_temp  rate=     3.120 degC/s (limit 1.5)
+[   329.0 s] ANOMALY RATE_SPIKE    coolant_temp  rate=     2.890 degC/s (limit 1.5)
+[   330.0 s] ANOMALY RATE_SPIKE    coolant_temp  rate=     3.460 degC/s (limit 1.5)
+[   331.0 s] ANOMALY RATE_SPIKE    coolant_temp  rate=     2.860 degC/s (limit 1.5)
+[   332.0 s] ANOMALY RATE_SPIKE    coolant_temp  rate=     3.060 degC/s (limit 1.5)
+[   333.0 s] ANOMALY RATE_SPIKE    coolant_temp  rate=     3.490 degC/s (limit 1.5)
+[   334.0 s] ANOMALY OUT_OF_RANGE  coolant_temp  value=    87.550 degC (limit 0.0..85.0)
+[   334.0 s] ANOMALY RATE_SPIKE    coolant_temp  rate=     2.810 degC/s (limit 1.5)
+[   335.0 s] ANOMALY OUT_OF_RANGE  coolant_temp  value=    91.380 degC (limit 0.0..85.0)
+[   335.0 s] ANOMALY RATE_SPIKE    coolant_temp  rate=     3.830 degC/s (limit 1.5)
+[   336.0 s] ANOMALY OUT_OF_RANGE  coolant_temp  value=    93.600 degC (limit 0.0..85.0)
+[   336.0 s] ANOMALY RATE_SPIKE    coolant_temp  rate=     2.220 degC/s (limit 1.5)
+[   337.0 s] ANOMALY OUT_OF_RANGE  coolant_temp  value=    96.750 degC (limit 0.0..85.0)
+[   337.0 s] ANOMALY RATE_SPIKE    coolant_temp  rate=     3.150 degC/s (limit 1.5)
+[   338.0 s] ANOMALY OUT_OF_RANGE  coolant_temp  value=   100.020 degC (limit 0.0..85.0)
+[   338.0 s] ANOMALY RATE_SPIKE    coolant_temp  rate=     3.270 degC/s (limit 1.5)
+[   339.0 s] ANOMALY OUT_OF_RANGE  coolant_temp  value=   102.910 degC (limit 0.0..85.0)
+[   339.0 s] ANOMALY RATE_SPIKE    coolant_temp  rate=     2.890 degC/s (limit 1.5)
+[   340.0 s] ANOMALY OUT_OF_RANGE  coolant_temp  value=   106.030 degC (limit 0.0..85.0)
+[   340.0 s] ANOMALY RATE_SPIKE    coolant_temp  rate=     3.120 degC/s (limit 1.5)
+[   341.0 s] ANOMALY OUT_OF_RANGE  coolant_temp  value=   109.570 degC (limit 0.0..85.0)
+[   341.0 s] ANOMALY RATE_SPIKE    coolant_temp  rate=     3.540 degC/s (limit 1.5)
+[   342.0 s] ANOMALY OUT_OF_RANGE  coolant_temp  value=   112.190 degC (limit 0.0..85.0)
+[   342.0 s] ANOMALY RATE_SPIKE    coolant_temp  rate=     2.620 degC/s (limit 1.5)
+[   343.0 s] ANOMALY OUT_OF_RANGE  coolant_temp  value=   115.360 degC (limit 0.0..85.0)
+[   343.0 s] ANOMALY RATE_SPIKE    coolant_temp  rate=     3.170 degC/s (limit 1.5)
+[   344.0 s] ANOMALY OUT_OF_RANGE  coolant_temp  value=   118.030 degC (limit 0.0..85.0)
+[   344.0 s] ANOMALY RATE_SPIKE    coolant_temp  rate=     2.670 degC/s (limit 1.5)
+[   345.0 s] ANOMALY OUT_OF_RANGE  coolant_temp  value=   121.980 degC (limit 0.0..85.0)
+[   345.0 s] ANOMALY RATE_SPIKE    coolant_temp  rate=     3.950 degC/s (limit 1.5)
+[   346.0 s] ANOMALY OUT_OF_RANGE  coolant_temp  value=   121.450 degC (limit 0.0..85.0)
+[   347.0 s] ANOMALY OUT_OF_RANGE  coolant_temp  value=   107.820 degC (limit 0.0..85.0)
+[   347.0 s] ANOMALY RATE_SPIKE    coolant_temp  rate=    13.630 degC/s (limit 1.5)
+[   348.0 s] ANOMALY OUT_OF_RANGE  coolant_temp  value=    94.180 degC (limit 0.0..85.0)
+[   348.0 s] ANOMALY RATE_SPIKE    coolant_temp  rate=    13.640 degC/s (limit 1.5)
+[   349.0 s] ANOMALY RATE_SPIKE    coolant_temp  rate=    13.100 degC/s (limit 1.5)
+[   350.0 s] ANOMALY RATE_SPIKE    coolant_temp  rate=    13.570 degC/s (limit 1.5)
+[   351.0 s] ANOMALY RATE_SPIKE    coolant_temp  rate=    13.260 degC/s (limit 1.5)
+[   352.0 s] ANOMALY RATE_SPIKE    coolant_temp  rate=    11.280 degC/s (limit 1.5)
+[   455.0 s] ANOMALY STALE_SENSOR  tank_pressure value=  2791.910 psi unchanged for 6 packets
+[   540.0 s] ANOMALY OUT_OF_RANGE  gyro_rate     value=    48.000 deg/s (limit -30.0..30.0)
+[   540.0 s] ANOMALY RATE_SPIKE    gyro_rate     rate=    49.500 deg/s/s (limit 20.0)
+[   541.0 s] ANOMALY RATE_SPIKE    gyro_rate     rate=    49.010 deg/s/s (limit 20.0)
+
+=== Mission Summary ===
+Packets processed : 600
+Malformed lines   : 0
+Total anomalies   : 56 (range 22, rate 33, stale 1)
+
+Channel           Range     Rate    Stale
+batt_voltage          6        0        0
+batt_temp             0        0        0
+tank_pressure         0        0        1
+gyro_rate             1        2        0
+coolant_temp         15       31        0
+
+Worst event per channel:
+  batt_voltage  OUT_OF_RANGE at t=183.0 s, value=20.722 V (excess 3.278)
+  batt_temp     none
+  tank_pressure STALE_SENSOR at t=455.0 s, value=2791.910 psi
+  gyro_rate     RATE_SPIKE at t=540.0 s, value=48.000 deg/s (excess 49.500)
+  coolant_temp  OUT_OF_RANGE at t=345.0 s, value=121.980 degC (excess 36.980)
